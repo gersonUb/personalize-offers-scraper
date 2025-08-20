@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "domain"
+version = "0.1.0"
+description = ""
+authors = ["gersonUb <gersoncabj@gmail.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.13"
+sqlalchemy = "^2.0.43"
+sqlmodel = "^0.0.24"
+pydantic = "^2.11.7"
+asyncpg = "^0.30.0"
+beautifulsoup4 = "^4.13.4"
+playwright = "^1.54.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.1"
+pytest-asyncio = "^1.1.0"
+httpx = "^0.28.1"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
